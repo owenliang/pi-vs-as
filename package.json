@@ -1,0 +1,21 @@
+{
+  "name": "pi-vs-as",
+  "version": "1.0.0",
+  "description": "pi-agent-core vs agentscope",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "npx tsx src/index.ts",
+    "build": "npx tsc"
+  },
+  "dependencies": {
+    "@mariozechner/pi-agent-core": "^0.65.2",
+    "@mariozechner/pi-ai": "^0.1.0",
+    "dotenv": "^17.4.1"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.2"
+  }
+}
